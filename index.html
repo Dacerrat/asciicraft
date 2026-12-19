@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AsciiCraft</title>
+<style>
+  * { margin: 0; box-sizing: border-box }
+  body { background: #14171a; color: #e6eaec; font: 14px/1.45 system-ui, sans-serif; height: 100vh; overflow: hidden }
+  #screen { display: block; width: 100vw; height: 100vh; cursor: crosshair }
+  #stats, #help { position: fixed; left: 12px; background: rgb(12 15 17 / .78); padding: 8px 12px; border-radius: 6px; pointer-events: none }
+  #stats { top: 12px; font: 13px/1.5 Consolas, "DejaVu Sans Mono", monospace; white-space: pre }
+  #help { bottom: 12px }
+  #message { position: fixed; inset: 0; margin: auto; width: min(480px, 90vw); height: fit-content; background: #262c31; padding: 20px 24px; border-radius: 8px; font-size: 16px }
+  [hidden] { display: none !important }
+</style>
+</head>
+<body>
+<canvas id="screen" aria-label="View of the world"></canvas>
+<div id="stats">Loading…</div>
+<div id="help">Click to look around · WASD move · Space and Shift up and down · E faster · F3 statistics</div>
+<div id="message" role="alert" hidden></div>
+<script type="module" src="/src/app/main.ts"></script>
+</body>
+</html>

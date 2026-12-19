@@ -1,0 +1,29 @@
+{
+  "name": "asciicraft",
+  "private": true,
+  "version": "0.1.0",
+  "description": "First-person block world drawn with text characters, computed on the CPU",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dacerrat/asciicraft.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run check && vite build",
+    "preview": "vite preview",
+    "check": "tsc -p tsconfig.json && tsc -p tsconfig.node.json",
+    "test": "node --test test/*.test.ts",
+    "bench": "node bench/bench.ts",
+    "flicker": "node bench/flicker.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.4"
+  }
+}
